@@ -18,7 +18,7 @@
             <div class="flex items-center gap-4 mb-10">
                 <div
                     class="w-16 h-16 shrink-0 relative bg-blue-100 rounded shadow-sm border border-blue-200 flex items-center justify-center">
-                    <span class="text-blue-700 font-bold text-xs">LOGO</span>
+                    <img src="{{ asset('images/logo.png') }}" alt="Logo Unsulbar" class="w-full h-full object-contain">
                     <div
                         class="absolute -bottom-1 -right-1 w-6 h-6 bg-teal-400 rounded-full border-2 border-white flex items-center justify-center">
                         <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
